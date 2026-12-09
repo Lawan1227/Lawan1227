@@ -1,52 +1,71 @@
-# Lucas Henrique Silva
+<!-- Opcional: banner. Coloque a imagem em images/banner.png e descomente -->
+<!-- ![Banner](images/banner.png) -->
+
+# Hi, I'm Lucas 👋
+
 **Information Systems Student | Data Analytics & Business Intelligence**
 
-Sou estudante de Sistemas de Informação na Universidade do Distrito Federal (UnDF), com interesse em Data Analytics, Business Intelligence e tecnologias de banco de dados.
+---
 
-Estou desenvolvendo minhas habilidades em consulta, análise, visualização e geração de relatórios, combinando SQL, Python e ferramentas de BI para transformar dados em insights úteis.
+**About Me**
 
-## 🛠️ Tech Stack
+I'm an Information Systems student at the University of the Federal District (UnDF), focused on Data Analytics, Business Intelligence and databases. I'm building my skills in querying, analysis, visualization and reporting, combining SQL, Python and BI tools to turn data into useful insights.
 
-**Programming & Data**
-- Python
-- SQL
+---
 
-**Databases & Query Tools**
-- Teradata
-- DBeaver
+## Stack
 
-**Business Intelligence & Visualization**
-- Power BI
-- Qlik Sense
+### Languages & Databases
 
-**Tools**
-- Git
-- GitHub
-- Excel
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge)
+![Teradata](https://img.shields.io/badge/Teradata-F37440?style=for-the-badge&logo=teradata&logoColor=white)
+![DBeaver](https://img.shields.io/badge/DBeaver-382923?style=for-the-badge&logo=dbeaver&logoColor=white)
 
-## 🎓 Education
+### BI & Visualization
 
-- **Information Systems** — University of the Federal District (UnDF) · *cursando bacharelado*
-- **Data Analytics with Python** — DataCamp · *em andamento*
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Qlik Sense](https://img.shields.io/badge/Qlik_Sense-009848?style=for-the-badge&logo=qlik&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 
-## 📚 Currently Learning
+### Tools
+
+![Git](https://img.shields.io/badge/git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+## Education
+
+- 🎓 **Information Systems** — University of the Federal District (UnDF) · *in progress*
+- 📚 **Data Analytics with Python** — DataCamp · *in progress*
+
+## Currently Learning
 
 - Data Analysis with Python
 - SQL and database management
 - Data visualization and dashboard development
 - Business Intelligence
 
-## 🐍 Contributions
+---
+
+## Stats
+
+![Lucas's GitHub Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=Lawan1227&show_icons=true&include_all_commits=true&count_private=true&title_color=214C86&icon_color=214C86&text_color=333333&bg_color=ffffff)
+![Lucas's Top Languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Lawan1227&layout=compact&langs_count=7&title_color=214C86&icon_color=214C86&text_color=333333&bg_color=ffffff)
+
+## Contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lawan1227/Lawan1227/output/github-snake-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lawan1227/Lawan1227/output/github-snake.svg">
-  <img alt="Snake animation das minhas contribuições no GitHub" src="https://raw.githubusercontent.com/Lawan1227/Lawan1227/output/github-snake.svg">
+  <img alt="Snake animation of my GitHub contributions" src="https://raw.githubusercontent.com/Lawan1227/Lawan1227/output/github-snake.svg">
 </picture>
 
-## 📫 Connect with me
+---
 
-- GitHub: [@Lawan1227](https://github.com/Lawan1227)
-- Email: lucashscantanhede@gmail.com
+## Connect with me
 
-*Always learning, building projects and improving my skills in technology and data.*
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Lawan1227)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lucashscantanhede@gmail.com)
+<!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/SEU-USUARIO) -->
