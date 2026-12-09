@@ -1,30 +1,52 @@
-# Lucas
+# Lucas Henrique Silva
+**Information Systems Student | Data Analytics & Business Intelligence**
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=58A6FF&width=435&lines=Information+Systems+Student;Building+things+with+code;Learning.+Building.+Improving." alt="Typing SVG" />
+Sou estudante de Sistemas de Informação na Universidade do Distrito Federal (UnDF), com interesse em Data Analytics, Business Intelligence e tecnologias de banco de dados.
 
-Information Systems student at UnDF 🇧🇷
+Estou desenvolvendo minhas habilidades em consulta, análise, visualização e geração de relatórios, combinando SQL, Python e ferramentas de BI para transformar dados em insights úteis.
 
-Interested in software development, data and technology.
+## 🛠️ Tech Stack
 
-Currently working with **C, Python, SQL and data analysis.**
+**Programming & Data**
+- Python
+- SQL
 
----
+**Databases & Query Tools**
+- Teradata
+- DBeaver
 
-### Tech Stack
+**Business Intelligence & Visualization**
+- Power BI
+- Qlik Sense
 
-<p>
-  <img src="https://skillicons.dev/icons?i=c,python,mysql,git,github,vscode&theme=dark" />
-</p>
+**Tools**
+- Git
+- GitHub
+- Excel
 
-### GitHub
+## 🎓 Education
 
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Lawan1227&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58A6FF&icon_color=58A6FF&text_color=c9d1d9" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lawan1227&layout=compact&hide_border=true&bg_color=0d1117&title_color=58A6FF&text_color=c9d1d9" />
-</p>
+- **Information Systems** — University of the Federal District (UnDF) · *cursando bacharelado*
+- **Data Analytics with Python** — DataCamp · *em andamento*
 
----
+## 📚 Currently Learning
 
-<p align="center">
-  <i>Discipline. Curiosity. Continuous improvement.</i>
-</p>
+- Data Analysis with Python
+- SQL and database management
+- Data visualization and dashboard development
+- Business Intelligence
+
+## 🐍 Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lawan1227/Lawan1227/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lawan1227/Lawan1227/output/github-snake.svg">
+  <img alt="Snake animation das minhas contribuições no GitHub" src="https://raw.githubusercontent.com/Lawan1227/Lawan1227/output/github-snake.svg">
+</picture>
+
+## 📫 Connect with me
+
+- GitHub: [@Lawan1227](https://github.com/Lawan1227)
+- Email: lucashscantanhede@gmail.com
+
+*Always learning, building projects and improving my skills in technology and data.*
