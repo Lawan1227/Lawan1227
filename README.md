@@ -54,15 +54,7 @@ I'm an Information Systems student at the University of the Federal District (Un
 ![Lucas's GitHub Stats](https://github-readme-stats-eight-theta.vercel.app/api?username=Lawan1227&show_icons=true&include_all_commits=true&count_private=true&title_color=214C86&icon_color=214C86&text_color=333333&bg_color=ffffff)
 ![Lucas's Top Languages](https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=Lawan1227&layout=compact&langs_count=7&title_color=214C86&icon_color=214C86&text_color=333333&bg_color=ffffff)
 
-## Contributions
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lawan1227/Lawan1227/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lawan1227/Lawan1227/output/github-snake.svg">
-  <img alt="Snake animation of my GitHub contributions" src="https://raw.githubusercontent.com/Lawan1227/Lawan1227/output/github-snake.svg">
-</picture>
-
----
 
 ## Connect with me
 
